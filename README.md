@@ -80,7 +80,7 @@ jobs:
 | -------------------------- | ------------------------------------------------------------------------- | ------------------------------------- | ----------------- |
 | `allowed-conclusions`      | Comma-separated list of acceptable conclusions                            | `success,skipped`                     | `success,skipped` |
 | `api-endpoint`             | Custom GitHub API endpoint (for GHE)                                      | `https://github.mycompany.com/api/v3` | -                 |
-| `bundler-cache`            | Enable Bundler cache in `ruby/setup-ruby`                                 | `true`                                | `true`            |
+| `bundler-cache`            | Cache installed gems across runs; when `false`, gems are still installed but not cached | `true`/`false`         | `true`            |
 | `check-name`               | Specific check name to wait for                                           | `"Run tests"`                         | -                 |
 | `check-regexp`             | Filter checks using regex pattern                                         | `"test-.*"`                           | -                 |
 | `checks-discovery-timeout` | Seconds to wait for checks to be discovered                               | `60`                                  | `60`              |
